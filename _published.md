@@ -117,3 +117,34 @@
      rate on the channel. E (rice) unjudgeable, never distributed. C (neck, 2026-11-27) too new to report.
      A (sneeze) is today's and will first appear around 2026-11-30.
      Nothing has beaten the 1,200-1,580 band. -->
+| 2026-11-29 | Holding in your pee: the first urge arrives at ~40% of maximal cystometric capacity and a strong desire only at ~70% (Jura & Payne, 'Bladder Filling and Storage: (Coarse) Sensation', Rapid and Practical Interpretation of Urodynamics 2015) - so the urge is a fixed FRACTION, never a fixed volume. It can burst, but almost never from holding: across 713 published spontaneous ruptures the top cause was alcohol at 39.27% (Zhang 2021, via McCague & Miller, Cureus 2023;15(11):e48107), because alcohol drives diuresis AND causes 'bladder sensorium dysfunction' - it fills you fast and switches the warning off. SECOND SURPRISE after the payoff: Tuk, Trampe & Warlop, Psychological Science 2011;22(5):627-633 (Ig Nobel, Sep 2011) - four studies, 'higher levels of bladder pressure resulted in an increased ability to resist impulsive choices in monetary decision making'. Ends on a named unknown: no established safe holding time. | inside-out (day 10 of 10) | B - LONG (50-58 s, earn the length with a second surprise after the first payoff; the only dial never used - the last three runs were E, C, A) | 57.8 s | Is Holding In Your Pee Bad? | https://www.youtube.com/watch?v=b6clb0MNW_4 |
+
+<!-- analytics pulled 2026-11-29 (2026-11-15..29, channel==MINE; Analytics lags ~2 days, so 2026-11-28's sneeze Short and today's pee Short are absent - expected).
+     views | avgViewPct | likes | subs - sorted by views:
+       iCXYZpZDJyM crowd crush      1394 | 82.6% | 23 (1.65%) | 0
+       yNgchqEjElg power line       1375 | 76.9% | 36 (2.62%) | 0   <-- still the best like rate on the channel
+       YjfJ43tg7WI too much water   1143 | 50.1% | 10 (0.88%) | 0
+       iRD0kZhUftc pop a pimple     1089 | 41.9% |  7 (0.64%) | 0   <-- experiment D
+       eyYkf64VR6A lifting the car  1017 | 72.7% | 17 (1.67%) | 1
+       ZjMvVbNRia0 fall through ice  122 | 78.6% |  1 | 0   (tail only)
+       e_YCKso2Mv0 pan fire           49 | 50.5% |  0 | 0   (tail only)
+       4v1VVF8hduY cracking neck      17 | 41.6% |  0 | 0   <-- experiment C, published 2026-11-27. SEVENTEEN views in two days.
+       fMH8Xyg2Ny4 reheating rice      10 | 49.7% |  0 | 0   <-- experiment E, published 2026-11-24. TEN views in five days.
+       hwmt-hYktLQ heat stroke          5 | 72.3% |  0 | 0   <-- published 2026-11-22. FIVE views in seven days.
+     THE QUESTION-TITLE THEORY IS DEAD. The 2026-11-27 and 2026-11-28 notes proposed that the two zero-distribution videos
+     were the only ones titled as health INSTRUCTIONS, and that titles shaped as QUESTIONS about the body distributed
+     normally. 'Is Cracking Your Neck Bad?' is a question about the body, in the same shape as the pimple Short that got
+     1,089, and it has 17 views in two days. So the common factor is not the title form.
+     What is now true, stated plainly: THREE of the last four measurable uploads got essentially no distribution
+     (heat stroke 5, reheating rice 10, cracking neck 17), while the pimple Short published between the first two got
+     1,089. The old premise written into the routine - 'every video gets ~1,000-1,400 views in its first few hours' -
+     has not held since 2026-11-22. This is now a six-day pattern across three different experiment dials (E, C, and an
+     undialled upload), three different topics and both title forms, which points at something channel- or
+     delivery-level rather than at the writing.
+     What has NOT been checked yet, and should be, in YouTube Studio by hand: whether hwmt-hYktLQ, fMH8Xyg2Ny4 and
+     4v1VVF8hduY carry a limited-features / borderline-content notice; whether the channel itself carries one; and what
+     the traffic-source breakdown looks like (is the Shorts feed serving them at all, or are impressions near zero).
+     Until that is known, no change to the writing can be judged, because no recent video has been distributed enough
+     to measure. Experiment results so far: D (pimple) 1,089 / 41.9% / 0.64% like rate - worst retention and like rate
+     on the channel. E (rice) and C (neck) unjudgeable: never distributed. A (sneeze, 2026-11-28) first reports ~2026-11-30.
+     B (pee, today) is the last unused dial; if it also lands near zero, that is five in a row and the cause is not the script. -->
