@@ -148,3 +148,28 @@
      to measure. Experiment results so far: D (pimple) 1,089 / 41.9% / 0.64% like rate - worst retention and like rate
      on the channel. E (rice) and C (neck) unjudgeable: never distributed. A (sneeze, 2026-11-28) first reports ~2026-11-30.
      B (pee, today) is the last unused dial; if it also lands near zero, that is five in a row and the cause is not the script. -->
+| 2026-11-30 | Leaded gasoline: it was deliberate. Midgley found in Dec 1921 at Dayton Research Laboratories that tetraethyl lead stopped engine knock; GM owned the patent jointly filed by Kettering and Midgley, and the additive was promoted as an inexpensive alternative superior to ethanol blends "on which they could make very little profit" (Wikipedia, 'Thomas Midgley Jr.'). Standard Oil's Bayway, New Jersey plant: "within the first two months of its operation, the new plant was plagued by more cases of lead poisoning, hallucinations, insanity, and five deaths". At the 30 Oct 1924 press conference Midgley poured TEL over his hands and inhaled its vapour for sixty seconds to show it was safe - having taken a long vacation in 1923 to cure lead poisoning. Leaded petrol for cars ended worldwide in 2021, Algeria last, UNEP announcing it 30 Aug 2021. Ends on a named unknown: WHO says there is no level of lead exposure known to be without harmful effects, and lead is stored in bone for decades (ATSDR ToxProfile ch.2). | paper-atlas (day 1 of 10) | E - EARLY ANSWER (full answer by 8.1 s - knock, cheap, patent - then the rest proves the viewer still does not believe it; the only dial besides D not used in the last three runs, and the only one never judged, since its single prior outing was never distributed) | 52.4 s | Why They Put Lead In Gasoline | https://www.youtube.com/watch?v=y6IcIkkTLIE |
+
+<!-- analytics pulled 2026-11-30 (2026-11-16..30, channel==MINE; Analytics lags ~2 days, so today's lead Short is absent and 2026-11-29's pee Short is barely counted - expected).
+     views | avgViewPct | likes | subs - sorted by views:
+       yNgchqEjElg power line       1375 | 76.9% | 36 (2.62%) | 0   <-- still the best like rate on the channel
+       YjfJ43tg7WI too much water   1143 | 50.1% | 10 (0.88%) | 0
+       iRD0kZhUftc pop a pimple     1090 | 41.9% |  7 (0.64%) | 0   <-- experiment D
+       eyYkf64VR6A lifting the car  1020 | 72.7% | 17 (1.67%) | 1
+       0GC-7AEncpE holding a sneeze 1019 | 65.4% | 10 (0.98%) | 2   <-- experiment A, published 2026-11-28
+       iCXYZpZDJyM crowd crush       344 | 75.1% |  5 | 0   (tail only)
+       ZjMvVbNRia0 fall through ice  102 | 82.5% |  0 | 0   (tail only)
+       4v1VVF8hduY cracking neck      21 | 40.4% |  0 | 0   <-- experiment C, published 2026-11-27
+       fMH8Xyg2Ny4 reheating rice     14 | 58.8% |  0 | 0   <-- experiment E, published 2026-11-24
+       RZwjoD_nj4A holding your pee    5 |  2.5% |  0 | 0   <-- experiment B, published 2026-11-29, one day old
+       hwmt-hYktLQ heat stroke         5 | 72.3% |  0 | 0
+     THE ZERO-DISTRIBUTION STREAK IS BROKEN. The 2026-11-29 note said three of the last four measurable uploads had got
+     essentially no distribution and that if the pee Short also landed near zero it would be five in a row and the cause
+     would not be the script. That did not happen: the sneeze Short (experiment A, 2026-11-28) distributed normally and
+     is at 1,019 views with 2 subscribers gained, the first subs since lifting the car. So heat stroke, reheating rice
+     and cracking neck were a three-video gap, not a standing channel-level block. Whatever caused it, it cleared.
+     Experiment results so far: A (sneeze) 1,019 / 65.4% / 0.98% like rate - distributed, decent retention, weak likes.
+     D (pimple) 1,090 / 41.9% / 0.64% - worst retention and like rate. C (neck) and E (rice) unjudgeable, never
+     distributed. B (pee) one day old, too early. E is being re-run properly today for the first time.
+     Nothing has yet beaten the 1,200-1,580 band; the power-line Short (2.62% likes) is still the only one near
+     Blender4u's like rate, and it remains the one to beat. -->
