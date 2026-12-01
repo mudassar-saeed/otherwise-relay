@@ -173,3 +173,26 @@
      distributed. B (pee) one day old, too early. E is being re-run properly today for the first time.
      Nothing has yet beaten the 1,200-1,580 band; the power-line Short (2.62% likes) is still the only one near
      Blender4u's like rate, and it remains the one to beat. -->
+| 2026-12-01 | Why doctors refused to wash their hands. Vienna General Hospital, 1847: the First Obstetrical Clinic "had an average maternal mortality rate of about 10% due to puerperal fever"; the Second Clinic, staffed by student midwives who "were not engaged in autopsies and had no contact with corpses", "averaged less than 4%" - "doctors' wards had thrice the mortality of midwives' wards". In 1847 Semmelweis's friend Jakob Kolletschka "had been accidentally poked with a student's scalpel while performing a post mortem examination" and his autopsy "showed a pathology similar to that of the women who were dying from puerperal fever". Chlorinated-lime handwashing started mid-May 1847: April 1847 was 18.3%, then June 2.2%, July 1.2%, August 1.9%. His ideas "were rejected by the medical community" and some doctors "were offended at the suggestion that they should wash their hands". Committed to an asylum in 1865, "severely beaten by several guards, secured in a straitjacket, and confined to a darkened cell"; died 13 Aug 1865, aged 47, "from a gangrenous wound, due to an infection on his right hand", two weeks after committal. Ends on a named unknown: "The germ theory of disease had not yet been accepted in Vienna" - he never knew what was on his hands. (Source: Wikipedia, 'Ignaz Semmelweis'.) | paper-atlas (day 2 of 10) | C - COLD OPEN (frame 0 is the asylum cell with his own hand already blooming crimson, no setup at all; the explanation arrives after. Chosen because C is the only dial besides D not used in the last three runs, and its single prior outing - cracking neck, 2026-11-27 - was never distributed, so C has never actually been judged) | 50.8 s | Why Doctors Refused To Wash Their Hands | https://www.youtube.com/watch?v=KRfEJ_v3c54 |
+
+<!-- analytics pulled 2026-12-01 (2026-11-17..2026-12-01, channel==MINE; ~2-day lag, so yesterday's lead-gasoline Short y6IcIkkTLIE is absent and today's is too - expected).
+     views | avgViewPct | likes | subs - sorted by views:
+       YjfJ43tg7WI too much water   1144 | 50.1% | 10 (0.87%) | 0
+       b6clb0MNW_4 holding your pee 1110 | 66.4% | 18 (1.62%) | 0   <-- experiment B, published 2026-11-29
+       iRD0kZhUftc pop a pimple     1091 | 41.9% |  7 (0.64%) | 0   <-- experiment D
+       0GC-7AEncpE holding a sneeze 1051 | 65.8% | 10 (0.95%) | 2   <-- experiment A
+       eyYkf64VR6A lifting the car  1021 | 72.6% | 17 (1.67%) | 1
+       iCXYZpZDJyM crowd crush       322 | 74.4% |  7 | 0   (tail only)
+       yNgchqEjElg power line        153 | 90.3% |  1 | 0   (tail only; its 2.62% lifetime like rate still stands)
+       4v1VVF8hduY cracking neck      22 | 40.4% |  0 | 0   <-- experiment C, never distributed
+       fMH8Xyg2Ny4 reheating rice     17 | 58.8% |  0 | 0   <-- experiment E, never distributed
+       hwmt-hYktLQ heat stroke         6 | 72.3% |  0 | 0
+     EXPERIMENT B IS NOW THE BEST-JUDGED DIAL. B (pee, long, 50-58 s with a second surprise) finished at 1,110 views,
+     66.4% retention and 18 likes = 1.62%, the highest like rate of any dial yet measured and more than double D's.
+     Ranking of judged dials by like rate: B 1.62% > A 0.95% > D 0.64%. C and E remain unjudged (never distributed).
+     What has NOT changed: nothing has broken the view band. Every distributed upload in this window landed between
+     1,021 and 1,144 - a tighter band than the old 1,200-1,580 one, and slightly LOWER. So the view ceiling is not
+     moving with any of these dials; only the like rate is. The power-line Short's 2.62% is still the number to beat.
+     Today runs C properly for the first time (cold open). If C also lands near 1,100 with a weak like rate, the
+     remaining lever is not the dial - it is the topic choice and the ending, and B's "long with a second surprise"
+     shape is the one worth repeating while that is worked out. -->
