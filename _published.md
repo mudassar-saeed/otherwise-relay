@@ -196,3 +196,26 @@
      Today runs C properly for the first time (cold open). If C also lands near 1,100 with a weak like rate, the
      remaining lever is not the dial - it is the topic choice and the ending, and B's "long with a second surprise"
      shape is the one worth repeating while that is worked out. -->
+| 2026-12-02 | The coal mine canary was never meant to die. Wikipedia 'Sentinel species': 'The idea of placing a warm-blooded animal in a mine to detect carbon monoxide was first proposed by John Scott Haldane in 1895, and canaries were used as early as 1896'; birds' 'rapid breathing rate, small size, and high metabolism' make them 'succumb before the miners'; 'In some cases, the canaries were kept in cages with dedicated oxygen tanks so the birds could survive after their illness provided a warning.' Science and Industry Museum, 'The canary resuscitator': 'The circular door would be kept open and had a grill to prevent the canary escaping'; 'Once the canary showed signs of carbon monoxide poisoning the door would be closed and a valve opened', releasing oxygen from the tank on top to revive the bird, after which 'The miners would then be expected to evacuate the danger area'; cage 'made by Siebe Gorman & Co. Ltd, London'; credits Haldane with the idea after the 1896 Tylorstown Colliery explosion. Nautilus (30 Dec 2025): 'On this day in 1986, the British government announced a plan to phase out canaries from mining pits', replaced by electronic detectors. CDC: carbon monoxide is 'an odorless, colorless gas that kills without warning'; 'Replace your CO detector following the manufacturer's instructions or every 5 years.' Ends on the viewer: the canary had a way to be saved, yours just has an expiry date nobody told you to check. | paper-atlas (day 3 of 10) | D - ACCUSATION (opening line in the second person tells the viewer they personally have this wrong: 'You've got the canary wrong.' Chosen because the last three runs were B, E and C, leaving only A and D, and D's single prior outing - pop a pimple, 2026-11-23 - scored the worst like rate yet measured at 0.64%, so it had never been run on a strong topic. Run at B's proven long length with a second surprise, since B is still the best-judged dial at 1.58% likes) | 57.6 s | The Coal Mine Canary Wasn't Meant To Die | https://www.youtube.com/watch?v=yDIK8qKYSVo |
+
+<!-- analytics pulled 2026-12-02 (2026-11-18..2026-12-02, channel==MINE; ~2-day lag, so today's canary Short and yesterday's
+     Semmelweis Short KRfEJ_v3c54 are both absent - expected).
+     views | avgViewPct | likes | subs - sorted by views:
+       b6clb0MNW_4 holding your pee 1199 | 65.6% | 19 (1.58%) | 0   <-- experiment B
+       YjfJ43tg7WI too much water   1144 | 50.1% | 10 (0.87%) | 0
+       iRD0kZhUftc pop a pimple     1094 | 42.0% |  7 (0.64%) | 0   <-- experiment D, the only prior D
+       0GC-7AEncpE holding a sneeze 1054 | 65.9% | 10 (0.95%) | 2   <-- experiment A
+       eyYkf64VR6A lifting the car  1021 | 72.6% | 17 (1.67%) | 1
+       y6IcIkkTLIE leaded gasoline   122 | 56.2% |  2 (1.64%) | 1   <-- experiment E, paper-atlas day 1, 2026-11-30
+       yNgchqEjElg power line        108 | 86.3% |  0 | 0   (tail only; 2.62% lifetime like rate still the best)
+       4v1VVF8hduY cracking neck      22 | 40.4% |  0 | 0   <-- experiment C, never distributed
+       fMH8Xyg2Ny4 reheating rice     18 | 58.8% |  0 | 0   <-- experiment E, never distributed
+     WATCH THIS: the first paper-atlas Short (leaded gasoline, 2026-11-30) is at 122 views two days on, while every
+     distributed inside-out Short in the same window sits at 1,021-1,199. Its retention (56.2%) and like rate (1.64%)
+     are both fine, so this looks like a distribution gap, not a quality one - the same pattern as cracking neck and
+     reheating rice. One caveat before concluding anything: analytics lag about two days, so 122 may be a partial count
+     for a video barely two days old. Yesterday's Semmelweis Short will be the tiebreaker - if it also lands near 100
+     while inside-out landed near 1,100, the variable that changed is the STYLE, not the dial, and the rotation itself
+     needs re-examining. Check this first on the next run.
+     Judged dials by like rate, unchanged: B 1.58% > A 0.95% > D 0.64%. The 1,021-1,199 view band still stands. Today
+     runs D properly for the first time, on a universal topic at B's length. -->
