@@ -1,0 +1,65 @@
+{
+  "note": "Extra Shorts built on 2026-12-05 in the nine-video batch, AFTER the day's YouTube upload quota was exhausted. They are already rendered, QA'd and pushed to the 'queue' branch of this repo at the immutable SHA in each URL. Upload them in order, one publish date each, and REMOVE each entry once its upload succeeds. _pending.json takes priority over this file. Reserve each publish date in _skipdays.json only AFTER that upload succeeds.",
+  "queue": [
+    {
+      "video": "https://raw.githubusercontent.com/mudassar-saeed/otherwise-relay/2e667d5099310369566c6b6434ae3bae316512de/videos/fake-news-spreads-faster.mp4",
+      "title": "Fake News Spreads Faster Than Real News",
+      "description": "What did you last share without checking?\n\nMIT studied every verified true and false news story on Twitter from 2006 to 2017 \u2014 about 126,000 stories, tweeted by roughly 3 million people over 4.5 million times. False stories were 70% more likely to be retweeted. The truth took about six times as long to reach 1,500 people. The top 1% of false cascades routinely reached between 1,000 and 100,000 people; the truth rarely passed 1,000.\n\nAnd the twist: bots accelerated true and false news at the same rate. The gap is human. False stories were simply more novel, and people share what is new.\n\nSource: Vosoughi, Roy & Aral, \"The spread of true and false news online\", Science, March 2018.\n\n#shorts #fakenews #misinformation #internet #didyouknow",
+      "tags": [
+        "fake news",
+        "false news",
+        "misinformation",
+        "why does fake news spread so fast",
+        "does fake news spread faster than real news",
+        "why do people share fake news",
+        "how fast does misinformation spread",
+        "are bots spreading fake news",
+        "mit twitter study",
+        "vosoughi roy aral",
+        "information cascade",
+        "retweets",
+        "novelty bias",
+        "what happens if you",
+        "what would you do"
+      ],
+      "category_id": "27",
+      "privacy_status": "private",
+      "publish_at": "2026-12-15T03:00:00Z",
+      "topic": "false news spreads faster than true news; bots are not the cause",
+      "style": "inside-out",
+      "experiment": "E. EARLY ANSWER",
+      "runtime_s": 39.1,
+      "built_at": "2026-12-05"
+    },
+    {
+      "video": "https://raw.githubusercontent.com/mudassar-saeed/otherwise-relay/2e667d5099310369566c6b6434ae3bae316512de/videos/people-say-yes.mp4",
+      "title": "People Say Yes Way More Than You Think",
+      "description": "Who have you not asked yet?\n\nIn a 2008 study, people sent out to ask strangers for a favour first predicted how many they would have to approach. They guessed 7.2. The real number was 2.3. They assumed about six in seven would refuse; roughly every other person said yes.\n\nIt goes further. Chicago commuters told to talk to a stranger on the train reported a more positive \u2014 and no less productive \u2014 commute than those who sat alone, while a separate group predicted precisely the opposite. And after a conversation, people systematically underestimate how much the other person liked them, a misread that held for months.\n\nSources: Flynn & Lake, Journal of Personality and Social Psychology, 2008; Epley & Schroeder, \"Mistakenly Seeking Solitude\", JEP: General, 2014; Boothby et al., \"The Liking Gap in Conversations\", Psychological Science, 2018.\n\n#shorts #psychology #socialanxiety #rejection #didyouknow",
+      "tags": [
+        "asking for help",
+        "talking to strangers",
+        "fear of rejection",
+        "do people say yes more than you think",
+        "how often do people say no",
+        "is it awkward to talk to strangers",
+        "why am i scared to ask for help",
+        "do people like me more than i think",
+        "the liking gap",
+        "mistakenly seeking solitude",
+        "flynn and lake 2008",
+        "underestimating compliance",
+        "social anxiety",
+        "what happens if you",
+        "what would you do"
+      ],
+      "category_id": "27",
+      "privacy_status": "private",
+      "publish_at": "2026-12-16T03:00:00Z",
+      "topic": "people underestimate how often strangers say yes, and how much they are liked",
+      "style": "inside-out",
+      "experiment": "D. ACCUSATION",
+      "runtime_s": 39.4,
+      "built_at": "2026-12-05"
+    }
+  ]
+}
