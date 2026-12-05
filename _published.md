@@ -219,3 +219,31 @@
      needs re-examining. Check this first on the next run.
      Judged dials by like rate, unchanged: B 1.58% > A 0.95% > D 0.64%. The 1,021-1,199 view band still stands. Today
      runs D properly for the first time, on a universal topic at B's length. -->
+| 2026-12-05 | Why exit doors open outward. Wikipedia 'Iroquois Theatre fire': Chicago, 30 Dec 1903, infobox 'Deaths: 602', 'the worst theater fire in the United States'; 'Some exit doors opened inward into the auditorium and others employed a bascule-type European latch unfamiliar to many people that prevented the door from opening when the crowd pressed against it'; fire exits 'hidden behind draperies'; 'There were no exit signs on fire-escape exits, and doors were concealed behind drapery'; patron Frank Houseman opened a door 'because his ice box at home had a similar lock'; 'The Iroquois fire prompted widespread implementation of the panic bar, asbestos fire curtains, and doors that open outward.' Wikipedia 'Crash bar': Prinzler with architect Henry H. Dupont won 'a series of nine patents'; 'The first panic bar, made by Von Duprin, was available by 1908.' Wikipedia 'Carl Prinzler': he 'had been in Chicago on December 30, 1903, and... escaped becoming a victim'; Vonnegut Hardware Company; 'Under the trade name Von Duprin (a blend of the three principals names, VONnegut, DUpont, PRINzler)'. Script avoids the contested figures: says 'six hundred' (602/600/605 all cited), asserts no attendance or exit count, never claims the doors were unlocked (some were locked), never claims Prinzler held a ticket. Ends on the viewer: don't ask whether your exit is locked, ask which way it opens. | paper-atlas (day 6 of 10) | B - LONG (50-58 s with a second surprise after the first payoff). Chosen because the last three runs that produced a video were D (12-02), C (12-01) and E (11-30), leaving only A and B; B is the best-judged dial by like rate (1.58-1.62% across two pulls, vs A 0.95% and D 0.64%) and the 12-02 note recommended repeating its shape. A (under 22 s) was also eligible but fights paper-atlas, which needs room for maps-then-who-then-what. First surprise (unlocked doors, 600 dead, the crowd's own weight seals an inward door) fully landed at 11.0 s; second surprise (the push bar is named after three men - Vonnegut, DuPont, Prinzler) at 44-47 s. | 54.2 s | Why Exit Doors Open Outward | https://www.youtube.com/watch?v=hPsNW8qk-Uw |
+
+<!-- analytics pulled 2026-12-05 (2026-11-21..2026-12-05, channel==MINE; ~2-day lag, so today's exit-doors Short is absent - expected).
+     views | avgViewPct | likes | subs - sorted by views:
+       b6clb0MNW_4 holding your pee 1202 | 65.6% | 19 (1.58%) | 0   <-- experiment B, inside-out
+       iRD0kZhUftc pop a pimple     1095 | 42.0% |  7 (0.64%) | 0   <-- experiment D, inside-out
+       0GC-7AEncpE holding a sneeze 1052 | 66.0% | 10 (0.95%) | 2   <-- experiment A, inside-out
+       YjfJ43tg7WI too much water    226 | 48.9% |  3 | 0   (tail only)
+       y6IcIkkTLIE leaded gasoline   170 | 167.4% | 2 (1.18%) | 1  <-- experiment E, PAPER-ATLAS day 1, 2026-11-30
+       KRfEJ_v3c54 Semmelweis        160 | 29.2% |  1 | 0          <-- experiment C, PAPER-ATLAS day 2, 2026-12-01
+       eyYkf64VR6A lifting the car   154 | 57.9% |  2 | 0   (tail only)
+       fMH8Xyg2Ny4 reheating rice     24 | 58.8% |  0 | 0
+       4v1VVF8hduY cracking neck      22 | 40.4% |  0 | 0
+       yDIK8qKYSVo coal mine canary   12 | 36.0% |  0 | 0          <-- experiment D, PAPER-ATLAS day 3, 2026-12-02
+     THE TIEBREAKER THE 2026-12-02 NOTE ASKED FOR IS IN, AND IT IS DECISIVE: THE VARIABLE IS THE STYLE, NOT THE DIAL.
+     All three paper-atlas Shorts landed at 170, 160 and 12 views. All three inside-out Shorts in the same window
+     landed at 1,052-1,202. That is a ~7x gap, and it is not a quality or retention problem: the leaded-gasoline
+     Short has an average view percentage of 167% (viewers looped it more than once) and still stopped at 170 views.
+     The dial cannot explain it either - D scored 1,095 as inside-out and 12 as paper-atlas, the same dial.
+     IMPORTANT CONFOUND, do not skip it: all three paper-atlas Shorts were also HISTORY topics (lead, Semmelweis,
+     canary) rather than things that have already happened to the viewer, so style and topic lane are confounded.
+     Today's Short is the clean test - paper-atlas style, but a universal topic the viewer touches every day (the
+     exit door and its push bar), named in words people actually type. If it lands near 1,000, the problem was the
+     TOPIC and paper-atlas is fine. If it lands near 150 again, the problem is the STYLE and _rotation.json should
+     be changed to drop or shorten the paper-atlas block. CHECK THIS FIRST ON THE NEXT RUN - it decides the rotation.
+     Judged dials by like rate, unchanged: B 1.58% > A 0.95% > D 0.64%. C and E still never properly distributed.
+     ALSO NOTE: no video was published on 2026-12-03 or 2026-12-04. Those runs left no log row and no _pending.json,
+     so they failed before rendering. Three of the last six days produced nothing. -->
