@@ -261,3 +261,28 @@
      whether the gap is the STYLE or the TOPIC, because all three are universal everyday topics in plain searchable words.
      Together with the 2026-12-05 exit-doors Short (paper-atlas + universal topic), the next analytics pull should be able
      to separate the two. If exit-doors lands near 150 but these three land near 1,000, the variable is the style. -->
+
+<!-- 2026-12-06 RUN: NOTHING BUILT, NOTHING PUBLISHED.
+     Two reasons, in this order:
+     1. 2026-12-06 is in _skipdays.json - "Why Traffic Stops For No Reason" went public today at 03:00 UTC,
+        so no new video was built. Correct behaviour, not a failure.
+     2. The held-over video in _pending.json ("Willpower Is Not A Fuel Tank", built 2026-12-05) was attempted
+        anyway, because it uploads as PRIVATE with publish_at 2026-12-14T03:00:00Z - a scheduled upload for a
+        free date, not a second public video today, so the skip-day rule does not block it. It was refused
+        TWICE, 6 minutes apart (16:39 and 16:45 PKT), both times with the exact error:
+            ('This action has been throttled without retry.', None)
+        Same error as the 2026-12-05 attempt. _pending.json was left EXACTLY as it was and the relay branch
+        was NOT touched; the MP4 is still live at its SHA URL (verified HTTP 200 this run).
+     DIAGNOSTIC WORTH KEEPING: YouTube Data API *reads* worked fine this run (channel + playlistItems both 200,
+     before and after the refused uploads), so the connection is alive and the channel is reachable. It is the
+     upload action specifically that is refused. That does NOT by itself distinguish Zapier's own per-account
+     throttling from the Data API's daily upload quota - do not assert a cause. Note also that yesterday's
+     quota theory is now weaker: the 10,000-unit daily quota resets 13:00 Asia/Karachi, which was ~3.5 h before
+     the first attempt today, and no uploads have succeeded since the reset.
+     ODDITY, UNEXPLAINED, worth a look: both read results reported a "previous run of this action" only 1-2
+     minutes earlier, which does not line up with this session's own calls. If another session or Zap is hitting
+     this YouTube connection, that could be feeding the throttle. Not a conclusion, just something to check.
+     NEXT RUN: 2026-12-07 through 2026-12-13 are ALL skip days, so no new build is due until 2026-12-14.
+     _pending.json still takes priority and should be retried each run; _queue.json holds two more behind it
+     (publish_at 2026-12-15 and 2026-12-16). If the refusals continue, the publish_at dates in all three will
+     need moving forward, since they are now only 8, 9 and 10 days out. -->
