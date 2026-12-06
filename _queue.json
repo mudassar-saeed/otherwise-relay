@@ -4,7 +4,7 @@
     {
       "video": "https://raw.githubusercontent.com/mudassar-saeed/otherwise-relay/2e667d5099310369566c6b6434ae3bae316512de/videos/fake-news-spreads-faster.mp4",
       "title": "Fake News Spreads Faster Than Real News",
-      "description": "What did you last share without checking?\n\nMIT studied every verified true and false news story on Twitter from 2006 to 2017 \u2014 about 126,000 stories, tweeted by roughly 3 million people over 4.5 million times. False stories were 70% more likely to be retweeted. The truth took about six times as long to reach 1,500 people. The top 1% of false cascades routinely reached between 1,000 and 100,000 people; the truth rarely passed 1,000.\n\nAnd the twist: bots accelerated true and false news at the same rate. The gap is human. False stories were simply more novel, and people share what is new.\n\nSource: Vosoughi, Roy & Aral, \"The spread of true and false news online\", Science, March 2018.\n\n#shorts #fakenews #misinformation #internet #didyouknow",
+      "description": "What did you last share without checking?\n\nMIT studied every verified true and false news story on Twitter from 2006 to 2017 — about 126,000 stories, tweeted by roughly 3 million people over 4.5 million times. False stories were 70% more likely to be retweeted. The truth took about six times as long to reach 1,500 people. The top 1% of false cascades routinely reached between 1,000 and 100,000 people; the truth rarely passed 1,000.\n\nAnd the twist: bots accelerated true and false news at the same rate. The gap is human. False stories were simply more novel, and people share what is new.\n\nSource: Vosoughi, Roy & Aral, \"The spread of true and false news online\", Science, March 2018.\n\n#shorts #fakenews #misinformation #internet #didyouknow",
       "tags": [
         "fake news",
         "false news",
@@ -29,12 +29,13 @@
       "style": "inside-out",
       "experiment": "E. EARLY ANSWER",
       "runtime_s": 39.1,
-      "built_at": "2026-12-05"
+      "built_at": "2026-12-05",
+      "note": "GUARD, 2026-12-06: the user may upload this by hand, because the Zapier upload action was refused 5x on 2026-12-06 with ('This action has been throttled without retry.', None) while all YouTube read calls succeeded. BEFORE UPLOADING, check the channel: execute_zapier_read_action / _zap_raw_request / youtube_make_api_get_request, url https://www.googleapis.com/youtube/v3/search, querystring {\"part\":\"snippet\",\"forMine\":\"true\",\"type\":\"video\",\"q\":\"<a distinctive word from the title>\",\"maxResults\":\"10\"} - forMine=true DOES return private scheduled videos (verified 2026-12-06). If this title comes back, it is already on the channel: do NOT upload it again, remove it from this queue, commit and push. ALSO: if publish_at has already passed, move it to the next free 03:00 UTC date not in _skipdays.json, because a past publish_at is invalid."
     },
     {
       "video": "https://raw.githubusercontent.com/mudassar-saeed/otherwise-relay/2e667d5099310369566c6b6434ae3bae316512de/videos/people-say-yes.mp4",
       "title": "People Say Yes Way More Than You Think",
-      "description": "Who have you not asked yet?\n\nIn a 2008 study, people sent out to ask strangers for a favour first predicted how many they would have to approach. They guessed 7.2. The real number was 2.3. They assumed about six in seven would refuse; roughly every other person said yes.\n\nIt goes further. Chicago commuters told to talk to a stranger on the train reported a more positive \u2014 and no less productive \u2014 commute than those who sat alone, while a separate group predicted precisely the opposite. And after a conversation, people systematically underestimate how much the other person liked them, a misread that held for months.\n\nSources: Flynn & Lake, Journal of Personality and Social Psychology, 2008; Epley & Schroeder, \"Mistakenly Seeking Solitude\", JEP: General, 2014; Boothby et al., \"The Liking Gap in Conversations\", Psychological Science, 2018.\n\n#shorts #psychology #socialanxiety #rejection #didyouknow",
+      "description": "Who have you not asked yet?\n\nIn a 2008 study, people sent out to ask strangers for a favour first predicted how many they would have to approach. They guessed 7.2. The real number was 2.3. They assumed about six in seven would refuse; roughly every other person said yes.\n\nIt goes further. Chicago commuters told to talk to a stranger on the train reported a more positive — and no less productive — commute than those who sat alone, while a separate group predicted precisely the opposite. And after a conversation, people systematically underestimate how much the other person liked them, a misread that held for months.\n\nSources: Flynn & Lake, Journal of Personality and Social Psychology, 2008; Epley & Schroeder, \"Mistakenly Seeking Solitude\", JEP: General, 2014; Boothby et al., \"The Liking Gap in Conversations\", Psychological Science, 2018.\n\n#shorts #psychology #socialanxiety #rejection #didyouknow",
       "tags": [
         "asking for help",
         "talking to strangers",
@@ -59,7 +60,9 @@
       "style": "inside-out",
       "experiment": "D. ACCUSATION",
       "runtime_s": 39.4,
-      "built_at": "2026-12-05"
+      "built_at": "2026-12-05",
+      "note": "GUARD, 2026-12-06: the user may upload this by hand, because the Zapier upload action was refused 5x on 2026-12-06 with ('This action has been throttled without retry.', None) while all YouTube read calls succeeded. BEFORE UPLOADING, check the channel: execute_zapier_read_action / _zap_raw_request / youtube_make_api_get_request, url https://www.googleapis.com/youtube/v3/search, querystring {\"part\":\"snippet\",\"forMine\":\"true\",\"type\":\"video\",\"q\":\"<a distinctive word from the title>\",\"maxResults\":\"10\"} - forMine=true DOES return private scheduled videos (verified 2026-12-06). If this title comes back, it is already on the channel: do NOT upload it again, remove it from this queue, commit and push. ALSO: if publish_at has already passed, move it to the next free 03:00 UTC date not in _skipdays.json, because a past publish_at is invalid."
     }
-  ]
+  ],
+  "_comment": " | 2026-12-06: see each item's note - duplicate-upload guard added."
 }
